@@ -1,0 +1,15 @@
+# Material local de revisão e jornada
+/.review/
+/reports/jornada/
+/screenshots/drafts/
+
+# Artefatos brutos e dados sensíveis
+.env
+.env.*
+*.log
+*.sql
+*.dump
+*.bak
+*.key
+*.pem
+*.cnf
