@@ -1,10 +1,10 @@
 # Evidências de validação / Validation evidence
 
-[Voltar ao README / Back to README](../README.md)
+[Voltar ao README / Back to README](../README.md) · [Estudos de caso / Case studies](case-studies.md)
 
-Os resultados abaixo foram selecionados de registros internos existentes de **21/12/2026**. São resumos desidentificados de execuções reais, com dados de teste. Logs brutos permanecem no projeto original.
+Os resultados abaixo foram selecionados de registros internos existentes até **21/12/2026**. São resumos desidentificados de execuções reais, com dados de teste. Logs brutos permanecem no projeto original.
 
-Results below are selected from existing internal records dated **December 21, 2026**. They are de-identified summaries of actual test runs using test data. Raw logs remain with the original project.
+Results below are selected from existing internal records through **December 21, 2026**. They are de-identified summaries of actual test runs using test data. Raw logs remain with the original project.
 
 ## Resultados / Results
 
@@ -16,6 +16,8 @@ Results below are selected from existing internal records dated **December 21, 2
 | Segurança da API de pedidos / Order API security checks | 46 verificações / checks passed. |
 | Concorrência na confirmação manual de Pix / Manual Pix confirmation concurrency | 5/5 execuções independentes / independent runs passed. |
 | Homologação Selenium do Caixa / Cash register Selenium acceptance | Sucesso informado e aprovado pelo responsável / Successful result reported and accepted by the project owner. |
+| Homologação do histórico diário no desktop / Desktop daily history acceptance | Aprovada pelo responsável em 16/12/2026 / Accepted by the project owner on Dec 16, 2026. |
+| Saneamento de formulários e auditoria / Form and audit remediation | 6/6 métodos GREEN e 1/1 teste de navegador, abrangendo revisão e conflito de preço, aprovados em 21/12/2026 / 6/6 GREEN methods and 1/1 browser test covering review and price conflict, passed on Dec 21, 2026. |
 
 As verificações pertencem a execuções diferentes e podem se sobrepor. O tempo da regressão é tempo registrado de execução dos testes. / These checks belong to different runs and may overlap. Regression time is recorded test execution time.
 

@@ -1,6 +1,6 @@
 # Direitos autorais / Copyright
 
-© 2026 Jansen Nunes. Todos os direitos reservados. / All rights reserved.
+© 2026 Jansen Luiz Botana Nunes. Todos os direitos reservados. / All rights reserved.
 
 O PizzaSync e os materiais autorais apresentados neste portfólio são reservados ao titular dos direitos. O conteúdo deste repositório é disponibilizado para apresentação profissional e avaliação do projeto. A disponibilização não concede licença de uso, reprodução, distribuição ou exploração comercial do software proprietário. Eventual autorização de uso deve ser obtida com o titular dos direitos. Bibliotecas, marcas e demais materiais de terceiros permanecem sujeitos aos direitos e licenças de seus respectivos titulares.
 
