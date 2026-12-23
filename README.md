@@ -1,6 +1,6 @@
 # PizzaSync — Software Engineering Portfolio
 
-**Jansen Luiz Botana Nunes** · Sistema integrado de gestão de pedidos e operações para pizzarias / Integrated order and operations management system for pizzerias.
+**Jansen Nunes** · Sistema integrado de gestão de pedidos e operações para pizzarias / Integrated order and operations management system for pizzerias.
 
 [Português](#pt-br) · [English](#en) · [Demonstração / Demo](#demonstração--demo) · [Estudos de caso / Case studies](docs/case-studies.md) · [Arquitetura / Architecture](docs/architecture.md) · [Evidências / Evidence](docs/testing-evidence.md) · [Vídeo / Video](docs/demo-video.md)
 
@@ -148,8 +148,8 @@ This repository presents PizzaSync documentation and visual demonstrations. Prod
 
 ## Autor / Author
 
-**Jansen Luiz Botana Nunes**
+**Jansen Nunes**
 
 Desenvolvimento de software, integração de sistemas, qualidade de software e automação. / Software development, systems integration, software quality and automation.
 
-© 2026 Jansen Luiz Botana Nunes. Todos os direitos reservados / All rights reserved. [Aviso de direitos autorais / Copyright notice](COPYRIGHT.md).
+© 2026 Jansen Nunes. Todos os direitos reservados / All rights reserved. [Aviso de direitos autorais / Copyright notice](COPYRIGHT.md).
