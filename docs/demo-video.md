@@ -8,7 +8,7 @@ Escolha uma das narrações, em português ou inglês. Os tempos valem para uma 
 
 | Tempo / Time | Cena real / On screen | Narração PT-BR | English narration |
 | --- | --- | --- | --- |
-| 00:00–00:08 | Título e cardápio / Title and menu | “PizzaSync integra a compra online à operação de uma pizzaria.” | “PizzaSync connects online ordering with pizzeria operations.” |
+| 00:00–00:08 | Título e cardápio / Title and menu | “Pitza5 integra a compra online à operação de uma pizzaria.” | “Pitza5 connects online ordering with pizzeria operations.” |
 | 00:08–00:25 | Cardápio, carrinho, revisão / Menu, cart, review | “O cliente escolhe produtos e revisa o pedido. O servidor valida os valores e preserva a consistência da compra.” | “Customers select products and review their order. The server validates amounts and preserves purchase consistency.” |
 | 00:25–00:37 | Acompanhamento / Order tracking | “O cliente acompanha a situação do seu pedido.” | “Customers can track the progress of their own orders.” |
 | 00:37–00:56 | Caixa: fila e recibo fictício / Cash register: queue and sample receipt | “O Caixa registra o recebimento efetivo, o troco e o histórico. A confirmação manual de Pix também possui contratos HTTP validados.” | “The cash register records actual receipts, change and payment history. Manual Pix confirmation is also covered by validated HTTP contracts.” |

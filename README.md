@@ -1,4 +1,4 @@
-# PizzaSync — Software Engineering Portfolio
+# Pitza5 — Software Engineering Portfolio
 
 **Jansen Nunes** · Sistema integrado de gestão de pedidos e operações para pizzarias / Integrated order and operations management system for pizzerias.
 
@@ -12,7 +12,7 @@ Resultados registrados em 21/12/2026, em execuções distintas. / Results record
 
 ## PT-BR
 
-O PizzaSync é desenvolvido como projeto de produto comercial. Integra uma aplicação web, uma API REST e um aplicativo desktop nativo, contemplando diferentes etapas do processo operacional, desde a realização do pedido até seu acompanhamento e recebimento financeiro.
+O Pitza5 é desenvolvido como projeto de produto comercial. Integra uma aplicação web, uma API REST e um aplicativo desktop nativo, contemplando diferentes etapas do processo operacional, desde a realização do pedido até seu acompanhamento e recebimento financeiro.
 
 ### Funcionalidades
 
@@ -42,7 +42,7 @@ O PizzaSync é desenvolvido como projeto de produto comercial. Integra uma aplic
 
 ## EN
 
-PizzaSync is developed as a commercial product project. It integrates a web application, REST API and native desktop application across the operational workflow, from placing an order through tracking and recording payment.
+Pitza5 is developed as a commercial product project. It integrates a web application, REST API and native desktop application across the operational workflow, from placing an order through tracking and recording payment.
 
 ### Functionality
 
@@ -142,9 +142,9 @@ O responsável humano define requisitos, regras de negócio, arquitetura, crité
 
 ## Sobre o repositório / About this repository
 
-Este repositório apresenta a documentação e as demonstrações visuais do PizzaSync. O código-fonte do produto é mantido em repositório privado. As evidências correspondem a validações realizadas até 21/12/2026. As capturas foram produzidas em uma instalação isolada com dados fictícios. Projeto em desenvolvimento.
+Este repositório apresenta a documentação e as demonstrações visuais do Pitza5. O código-fonte do produto é mantido em repositório privado. As evidências correspondem a validações realizadas até 21/12/2026. As capturas foram produzidas em uma instalação isolada com dados fictícios. Projeto em desenvolvimento.
 
-This repository presents PizzaSync documentation and visual demonstrations. Product source code is maintained in a private repository. Test evidence reflects validation recorded through December 21, 2026; screenshots were produced in an isolated installation using synthetic data. The product is under development.
+This repository presents Pitza5 documentation and visual demonstrations. Product source code is maintained in a private repository. Test evidence reflects validation recorded through December 21, 2026; screenshots were produced in an isolated installation using synthetic data. The product is under development.
 
 ## Autor / Author
 
