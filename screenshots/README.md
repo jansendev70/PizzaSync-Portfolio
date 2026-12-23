@@ -36,3 +36,5 @@ The soft drink brand visible in the menu is **Guaraná Antarctica**, identified 
 5. Preserve os originais em `drafts/` (ignorado pelo Git); revise as cópias candidatas da galeria e solicite autorização antes de versionar ou publicar. / Preserve originals in `drafts/` (Git ignored); review gallery candidates and obtain authorization before committing or publishing.
 
 Não há necessidade de gerar imagens ilustrativas, reexecutar a suíte ou expor dados de produção. / There is no need to create mock images, rerun the suite or expose production data.
+
+**Nota de apresentação / Presentation note:** O nome exibido no cabeçalho das capturas 01, 04 e 05 foi substituído pela identidade visual do portfólio (Pitza5); as demais regiões das capturas permanecem inalteradas. / The name displayed in the header of screenshots 01, 04 and 05 was replaced with the portfolio branding (Pitza5); all other regions remain unchanged.
