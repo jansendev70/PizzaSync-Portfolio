@@ -38,7 +38,8 @@ O Pitza5 é desenvolvido como projeto de produto comercial. Integra uma aplicaç
 | Desktop | C (C11), GTK4, libcurl e cJSON |
 | Testes e automação | PHP CLI, Python `unittest`, Selenium e Bash |
 | Infraestrutura | Linux; ambiente de teste HTTPS com Apache |
-| Versionamento | Git e GitHub Projects |
+| Versionamento | Git |
+| Gestão do trabalho | GitHub Projects |
 
 ## EN
 
@@ -68,7 +69,8 @@ Pitza5 is developed as a commercial product project. It integrates a web applica
 | Desktop | C (C11), GTK4, libcurl and cJSON |
 | Testing and automation | PHP CLI, Python `unittest`, Selenium and Bash |
 | Infrastructure | Linux; Apache HTTPS test environment |
-| Version control | Git and GitHub Projects |
+| Version control | Git |
+| Work management | GitHub Projects |
 
 ## Demonstração / Demo
 
